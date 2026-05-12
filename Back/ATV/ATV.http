@@ -1,0 +1,6 @@
+@ATV_HostAddress = http://localhost:5000
+
+GET {{ATV_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
